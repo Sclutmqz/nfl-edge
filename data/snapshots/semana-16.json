@@ -1,0 +1,458 @@
+{
+  "created_at_utc": "2026-12-22T21:39:24+00:00",
+  "data_through_week": 15,
+  "games": {
+    "w16-0": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.5017245
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": -0.0577143
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.133
+        },
+        {
+          "name": "Local / visitante",
+          "v": -0.0491111
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 65,
+      "losing": "PHI",
+      "p": 0.3471592,
+      "winning": "HOU"
+    },
+    "w16-1": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": 0.039008
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": 0.1521429
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": 0.064
+        },
+        {
+          "name": "Local / visitante",
+          "v": 0.1162931
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 62,
+      "losing": "GB",
+      "p": 0.6180888,
+      "winning": "CHI"
+    },
+    "w16-10": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.0251485
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": -0.0997143
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.044
+        },
+        {
+          "name": "Local / visitante",
+          "v": -0.0656566
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 53,
+      "losing": "MIA",
+      "p": 0.4689103,
+      "winning": "LAC"
+    },
+    "w16-11": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.08268
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": -0.2851429
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.035
+        },
+        {
+          "name": "Local / visitante",
+          "v": -0.2166667
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 62,
+      "losing": "NYJ",
+      "p": 0.3753132,
+      "winning": "NE"
+    },
+    "w16-12": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": 0.0063865
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": 0.0874286
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": 0.031
+        },
+        {
+          "name": "Local / visitante",
+          "v": -0.005409
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 56,
+      "losing": "TEN",
+      "p": 0.5571013,
+      "winning": "LV"
+    },
+    "w16-13": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.1454585
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": -0.2588571
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.049
+        },
+        {
+          "name": "Local / visitante",
+          "v": -0.0472727
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 60,
+      "losing": "KC",
+      "p": 0.4035757,
+      "winning": "SF"
+    },
+    "w16-14": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.4846055
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": -0.2955714
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.152
+        },
+        {
+          "name": "Local / visitante",
+          "v": -0.104
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 72,
+      "losing": "DAL",
+      "p": 0.283701,
+      "winning": "JAX"
+    },
+    "w16-15": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": 0.2480135
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": 0.1792857
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": 0.096
+        },
+        {
+          "name": "Local / visitante",
+          "v": 0.1841667
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 69,
+      "losing": "NYG",
+      "p": 0.6936982,
+      "winning": "DET"
+    },
+    "w16-2": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.2208775
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": -0.0157143
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.077
+        },
+        {
+          "name": "Local / visitante",
+          "v": 0.0793131
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 53,
+      "losing": "DEN",
+      "p": 0.4689703,
+      "winning": "BUF"
+    },
+    "w16-3": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.025281
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": 0.0717143
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": 0.048
+        },
+        {
+          "name": "Local / visitante",
+          "v": 0.0610606
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 57,
+      "losing": "LAR",
+      "p": 0.5659863,
+      "winning": "SEA"
+    },
+    "w16-4": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.136952
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": 0.0498571
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.012
+        },
+        {
+          "name": "Local / visitante",
+          "v": 0.1493617
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 54,
+      "losing": "CAR",
+      "p": 0.5399812,
+      "winning": "PIT"
+    },
+    "w16-5": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.4528585
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": -0.1905714
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.13
+        },
+        {
+          "name": "Local / visitante",
+          "v": 0.0216667
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 66,
+      "losing": "IND",
+      "p": 0.3448481,
+      "winning": "CIN"
+    },
+    "w16-6": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.2771105
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": -0.0437143
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.085
+        },
+        {
+          "name": "Local / visitante",
+          "v": -0.0748485
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 59,
+      "losing": "ATL",
+      "p": 0.4083783,
+      "winning": "TB"
+    },
+    "w16-7": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": 0.070172
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": 0.209
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": 0.07
+        },
+        {
+          "name": "Local / visitante",
+          "v": 0.1229091
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 64,
+      "losing": "WAS",
+      "p": 0.6415461,
+      "winning": "MIN"
+    },
+    "w16-8": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": 0.220957
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": 0.042
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": 0.092
+        },
+        {
+          "name": "Local / visitante",
+          "v": -0.0378629
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 61,
+      "losing": "ARI",
+      "p": 0.6051796,
+      "winning": "NO"
+    },
+    "w16-9": {
+      "components": [
+        {
+          "name": "EPA neto (eficiencia)",
+          "v": -0.048654
+        },
+        {
+          "name": "Balance general 2025–26",
+          "v": -0.111
+        },
+        {
+          "name": "Diferencia de puntos / juego",
+          "v": -0.044
+        },
+        {
+          "name": "Local / visitante",
+          "v": -0.0081414
+        },
+        {
+          "name": "Ventaja de sede base",
+          "v": 0.11
+        }
+      ],
+      "edge": 53,
+      "losing": "BAL",
+      "p": 0.4745731,
+      "winning": "CLE"
+    }
+  },
+  "model_version": "v8-heuristica-1",
+  "schema": 1,
+  "season": 2026,
+  "week": 16
+}
